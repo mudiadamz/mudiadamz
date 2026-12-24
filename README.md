@@ -4,7 +4,7 @@
 
 Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan satu game untuk browser HP.
 
-[Threads](https://www.threads.com/@adm.uiux) · [Blog](https://admuiux.com/blog) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
+[Threads](https://www.threads.com/@adm.uiux) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
 
 ## Coba langsung di HP
 
@@ -28,6 +28,8 @@ Semuanya gratis dan tanpa daftar.
 **Satu harga bisa berarti dua.** Versi awal aplikasi nota membaca "beras 5kg 70rb" sebagai Rp&nbsp;350.000, padahal bisa juga Rp&nbsp;70.000 untuk semuanya. Sekarang penjual yang memilih. Pembeli yang menulis "sudah lunas" juga baru dihitung lunas setelah penjual mengecek uangnya.
 
 **Kesalahan ikut dicatat.** Contoh aturan di agent-gate pernah meloloskan push ke branch `main` padahal semua test lulus. [Ceritanya ada di README-nya](https://github.com/mudiadamz/agent-gate#cara-project-ini-dipimpin).
+
+**[Baca tiga build, dengan yang dipotong dan yang salah](https://mudiadamz.github.io/leading-builds/)**
 
 ## Mengundang saya bicara
 
