@@ -4,7 +4,7 @@
 
 Sekarang saya sedang menyiapkan satu game untuk browser HP. Di halaman ini ada yang sudah bisa dicoba, keputusan di baliknya, dan cara mengundang saya.
 
-[Threads](https://www.threads.com/@adm.uiux) · [Blog](https://admuiux.com/blog) · [Kirim pesan](https://admuiux.com/contact)
+[Threads](https://www.threads.com/@adm.uiux) · [Blog](https://admuiux.com/blog) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
 
 ## Coba langsung di HP
 
@@ -37,7 +37,7 @@ Tiga topik dari yang saya kerjakan:
 2. **Membatasi izin AI agent**, dengan contoh celah yang lolos dari test. [Tulisannya](https://admuiux.com/blog/gate-ai-agent-lubang-di-policy-sendiri)
 3. **Membuat program yang membaca chat orang Indonesia**, dari "25rb" sampai "sudah transfer ya kak". [Tulisannya](https://admuiux.com/blog/chat-pesanan-ke-nota-apa-yang-diotomatisasi)
 
-Sesinya online, dalam bahasa Indonesia. Tulis acara, tanggal, dan pesertanya lewat [halaman kontak](https://admuiux.com/contact).
+Sesinya online, dalam bahasa Indonesia. Isi tiap topik, bio, foto, dan format undangannya ada di [halaman undangan](https://mudiadamz.github.io/speaking/).
 
 ---
 
