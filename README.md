@@ -35,7 +35,7 @@ Semuanya gratis dan tanpa daftar.
 
 Tiga topik dari yang saya kerjakan:
 
-1. **Memimpin pembuatan software dari ide sampai rilis**, termasuk memilih apa yang dibuat dan memutuskan arti "selesai".
+1. **Memimpin pembuatan software dari ide sampai rilis**, termasuk memilih apa yang dibuat dan memutuskan arti "selesai". [Tulisannya](https://admuiux.com/blog/software-makin-cepat-arti-selesai)
 2. **Membatasi izin AI agent**, dengan contoh celah yang lolos dari test. [Tulisannya](https://admuiux.com/blog/gate-ai-agent-lubang-di-policy-sendiri)
 3. **Membuat program yang membaca chat orang Indonesia**, dari "25rb" sampai "sudah transfer ya kak". [Tulisannya](https://admuiux.com/blog/chat-pesanan-ke-nota-apa-yang-diotomatisasi)
 
