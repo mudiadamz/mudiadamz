@@ -41,6 +41,8 @@ Tiga topik dari yang saya kerjakan:
 
 Sesinya online, dalam bahasa Indonesia. Isi tiap topik, bio, foto, dan format undangannya ada di [halaman undangan](https://mudiadamz.github.io/speaking/).
 
+Nama saya juga ada di [Awesome Speakers Indonesia](https://github.com/rizafahmi/awesome-speakers-id#online), daftar pembicara di GitHub.
+
 ---
 
 Repo yang lebih lama, seperti contoh Kafka dan Spring dari 2021, masih terbuka di profil ini.
