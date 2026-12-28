@@ -4,7 +4,7 @@
 
 Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan satu game untuk browser HP.
 
-[Threads](https://www.threads.com/@adm.uiux) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
+[Threads](https://www.threads.com/@adm.uiux) · [Tentang saya](https://admuiux.com/about) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
 
 ## Coba langsung di HP
 
