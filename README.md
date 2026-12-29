@@ -4,6 +4,8 @@
 
 Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan satu game untuk browser HP.
 
+Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
+
 [Threads](https://www.threads.com/@adm.uiux) · [Tentang saya](https://admuiux.com/about) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
 
 ## Coba langsung di HP
@@ -14,6 +16,7 @@ Semuanya gratis dan tanpa daftar.
 - **[Giliran Siapa](https://giliran.admuiux.com)**<br>Tempel daftar nama, jadwal piket, ronda, atau takjil langsung jadi gambar untuk grup WA. [Kode](https://github.com/mudiadamz/fair-turns)
 - **[Siapa Bayar Siapa](https://siapa-bayar-siapa.admuiux.com)**<br>Tempel catatan patungan, langsung tahu siapa transfer ke siapa. [Kode](https://github.com/mudiadamz/chat-bill-split)
 - **[Sisa Berapa](https://stok.admuiux.com)**<br>Ketik yang laku hari ini, langsung tahu sisa stok dan uangnya. [Kode](https://github.com/mudiadamz/daily-stock-recap)
+- **[List Lengkap](https://gabung.admuiux.com)**<br>Tempel semua versi list grup WA, langsung jadi satu list lengkap. [Kode](https://github.com/mudiadamz/group-list-merge)
 - **[agent-gate](https://boleh-nggak.admuiux.com)**<br>Atur apa yang boleh dilakukan AI agent sendiri, apa yang harus ditanyakan dulu, dan apa yang ditolak. [Kode](https://github.com/mudiadamz/agent-gate)
 
 <p align="center">
@@ -24,7 +27,7 @@ Semuanya gratis dan tanpa daftar.
 
 **Memilih dulu, baru membuat.** Untuk game yang sekarang, ada empat ide yang ditimbang. Dua dibuat sketsanya sampai bisa dimainkan, lalu satu yang dilanjutkan.
 
-**Syarat rilis ditulis sebelum kodenya.** Kalau layar game berhenti lebih dari setengah detik di tengah ronde, game itu belum boleh rilis.
+**Syarat rilis ditulis sebelum kodenya.** Salah satunya, layar game tidak boleh berhenti lebih dari setengah detik di tengah ronde. Di minggu rilis saya mengganti tampilannya jadi 3D, sehingga cek rilis yang lama gugur dan tidak diulang penuh. Kelancaran di HP asli belum diukur.
 
 **Satu harga bisa berarti dua.** Versi awal aplikasi nota membaca "beras 5kg 70rb" sebagai Rp&nbsp;350.000, padahal bisa juga Rp&nbsp;70.000 untuk semuanya. Sekarang penjual yang memilih. Pembeli yang menulis "sudah lunas" juga baru dihitung lunas setelah penjual mengecek uangnya.
 
