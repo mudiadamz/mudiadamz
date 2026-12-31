@@ -8,6 +8,10 @@ Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
 
 [Threads](https://www.threads.com/@adm.uiux) · [Tentang saya](https://admuiux.com/about) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
 
+## Game buatan Indonesia
+
+**[gaming.men](https://gaming.men)** saya bangun dan pimpin: daftar game buatan orang Indonesia yang langsung bisa dimainkan di browser. Gratis. Tiap game mencantumkan nama pembuatnya, dan game itu tetap milik mereka. Kamu yang bikin gamenya? [Kirim ke sini](https://github.com/mudiadamz/gaming-men/issues/new?template=1-tambah-game.yml).
+
 ## Coba langsung di HP
 
 Semuanya gratis dan tanpa daftar.
