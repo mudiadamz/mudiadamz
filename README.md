@@ -2,11 +2,21 @@
 
 **Developer lead dari Indonesia, membuat software sejak 2015.**
 
-Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan satu game untuk browser HP.
+Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan game untuk browser HP.
 
 Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
 
 [Threads](https://www.threads.com/@adm.uiux) · [Tentang saya](https://admuiux.com/about) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
+
+## Baru rilis: Piring Kondangan
+
+Game yang saya pimpin, rilis 31 Desember 2026. Tumpuk lauk setinggi mungkin di kondangan, dan tetap senyum kalem tiap kamera lewat. Gratis di browser HP, tanpa daftar.
+
+**[Main di piring.admuiux.com](https://piring.admuiux.com)** · [Kode](https://github.com/mudiadamz/wedding-plate)
+
+<p align="center">
+  <a href="https://piring.admuiux.com"><img src="https://raw.githubusercontent.com/mudiadamz/wedding-plate/main/docs/demo.gif" width="260" alt="Potongan satu ronde Piring Kondangan: lauk ditumpuk di piring, tamu lain ikut menumpuk di sebelahnya"></a>
+</p>
 
 ## Game buatan Indonesia
 
