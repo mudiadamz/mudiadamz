@@ -2,7 +2,7 @@
 
 **Developer lead dari Indonesia, membuat software sejak 2015.**
 
-Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan game untuk browser HP.
+Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan Piring Kondangan, game untuk browser HP.
 
 Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
 
@@ -39,9 +39,9 @@ Semuanya gratis dan tanpa daftar.
 
 ## Cara saya memimpin sebuah project
 
-**Memilih dulu, baru membuat.** Untuk game yang sekarang, ada empat ide yang ditimbang. Dua dibuat sketsanya sampai bisa dimainkan, lalu satu yang dilanjutkan.
+**Memilih dulu, baru membuat.** Untuk Piring Kondangan, ada empat ide yang ditimbang. Dua dibuat sketsanya sampai bisa dimainkan, lalu satu yang dilanjutkan.
 
-**Syarat rilis ditulis sebelum kodenya.** Salah satunya, layar game tidak boleh berhenti lebih dari setengah detik di tengah ronde. Di minggu rilis saya mengganti tampilannya jadi 3D, sehingga cek rilis yang lama gugur dan tidak diulang penuh. Kelancaran di HP asli belum diukur.
+**Syarat rilis ditulis sebelum kodenya.** Salah satu syarat Piring Kondangan: layar tidak boleh berhenti lebih dari setengah detik di tengah ronde. Di minggu rilis saya mengganti tampilannya jadi 3D, sehingga cek rilis yang lama gugur dan tidak diulang penuh. Kelancaran di HP asli belum diukur.
 
 **Satu harga bisa berarti dua.** Versi awal aplikasi nota membaca "beras 5kg 70rb" sebagai Rp&nbsp;350.000, padahal bisa juga Rp&nbsp;70.000 untuk semuanya. Sekarang penjual yang memilih. Pembeli yang menulis "sudah lunas" juga baru dihitung lunas setelah penjual mengecek uangnya.
 
