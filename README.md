@@ -16,13 +16,16 @@ Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
 
 Di gambar: [Angkot Balap](https://gaming.men/angkot-balap) (AlleyBo55) · [Becak Keliling Kampung](https://gaming.men/becak-keliling-kampung) (dzirrr) · [Balap Karung 3D](https://gaming.men/balap-karung-3d) (rezastd) · [Adu Layangan](https://gaming.men/adu-layangan) (Yahya-nz)
 
-## Baru rilis: Piring Kondangan
+## Baru rilis
 
-Game yang saya pimpin, rilis 31 Desember 2026. Tumpuk lauk setinggi mungkin di kondangan, dan tetap senyum kalem tiap kamera lewat. Gratis di browser HP, tanpa daftar.
+**[Dapur PO](https://dapur.admuiux.com)**, 1 Januari 2027. Sebelum bilang "bisa" ke pembeli, penjual makanan PO cek dulu ordernya muat nggak di dapurnya. [Kode](https://github.com/mudiadamz/preorder-kitchen)
 
-**[Main di piring.admuiux.com](https://piring.admuiux.com)** · [Kode](https://github.com/mudiadamz/wedding-plate)
+**[Piring Kondangan](https://piring.admuiux.com)**, 31 Desember 2026. Tumpuk lauk setinggi mungkin di kondangan, dan tetap senyum kalem tiap kamera lewat. [Kode](https://github.com/mudiadamz/wedding-plate)
+
+Dua-duanya saya pimpin, gratis di browser HP, tanpa daftar.
 
 <p align="center">
+  <a href="https://dapur.admuiux.com"><img src="https://raw.githubusercontent.com/mudiadamz/preorder-kitchen/main/docs/demo.gif" width="260" alt="Ilustrasi Dapur PO: order 40 toples nastar dijawab NGGAK MUAT, lalu ditawarkan jumlah atau hari lain"></a>
   <a href="https://piring.admuiux.com"><img src="https://raw.githubusercontent.com/mudiadamz/wedding-plate/main/docs/demo.gif" width="260" alt="Potongan satu ronde Piring Kondangan: lauk ditumpuk di piring, tamu lain ikut menumpuk di sebelahnya"></a>
 </p>
 
@@ -37,11 +40,9 @@ Semuanya gratis dan tanpa daftar.
 - **[List Lengkap](https://gabung.admuiux.com)**<br>Tempel semua versi list grup WA, langsung jadi satu list lengkap. [Kode](https://github.com/mudiadamz/group-list-merge)
 - **[agent-gate](https://boleh-nggak.admuiux.com)**<br>Atur apa yang boleh dilakukan AI agent sendiri, apa yang harus ditanyakan dulu, dan apa yang ditolak. [Kode](https://github.com/mudiadamz/agent-gate)
 
-<p align="center">
-  <a href="https://nota.admuiux.com"><img src="https://raw.githubusercontent.com/mudiadamz/chat-receipt/main/docs/demo.gif" width="260" alt="Chat pesanan ditempel, lalu berubah menjadi nota"></a>
-</p>
-
 ## Cara saya memimpin sebuah project
+
+**Rilis ditahan, bukan ditambah.** Tes main Dapur PO pada 31 Desember menemukan lima kerusakan. Rilisnya saya tahan sehari, lalu tayang 1 Januari dengan kelimanya dibetulkan dan tanpa fitur baru.
 
 **Memilih dulu, baru membuat.** Untuk Piring Kondangan, ada empat ide yang ditimbang. Dua dibuat sketsanya sampai bisa dimainkan, lalu satu yang dilanjutkan.
 
