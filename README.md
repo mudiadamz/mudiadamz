@@ -2,11 +2,19 @@
 
 **Developer lead dari Indonesia, membuat software sejak 2015.**
 
-Sekarang saya memimpin pembuatan aplikasi, alat untuk AI agent, dan Piring Kondangan, game untuk browser HP.
+Sekarang saya memimpin [gaming.men](https://gaming.men), daftar game buatan orang Indonesia yang bisa langsung dimainkan di browser. Juga aplikasi, alat untuk AI agent, dan Piring Kondangan, game untuk browser HP.
 
 Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
 
 [Threads](https://www.threads.com/@adm.uiux) · [Tentang saya](https://admuiux.com/about) · [Blog](https://admuiux.com/blog) · [Cara saya memimpin build](https://mudiadamz.github.io/leading-builds/) · [Undang saya bicara](https://mudiadamz.github.io/speaking/)
+
+## Game buatan Indonesia
+
+[![Empat game buatan Indonesia sedang dimainkan: Angkot Balap, Becak Keliling Kampung, Balap Karung 3D, Adu Layangan](https://raw.githubusercontent.com/mudiadamz/gaming-men/main/docs/play.gif)](https://gaming.men)
+
+**[gaming.men](https://gaming.men)** saya bangun dan pimpin. Gratis, tanpa download. Tiap game mencantumkan nama pembuatnya, dan game itu tetap milik mereka. Kamu yang bikin gamenya? [Kirim ke sini](https://gaming.men/kirim-game).
+
+Di gambar: [Angkot Balap](https://gaming.men/angkot-balap) (AlleyBo55) · [Becak Keliling Kampung](https://gaming.men/becak-keliling-kampung) (dzirrr) · [Balap Karung 3D](https://gaming.men/balap-karung-3d) (rezastd) · [Adu Layangan](https://gaming.men/adu-layangan) (Yahya-nz)
 
 ## Baru rilis: Piring Kondangan
 
@@ -17,10 +25,6 @@ Game yang saya pimpin, rilis 31 Desember 2026. Tumpuk lauk setinggi mungkin di k
 <p align="center">
   <a href="https://piring.admuiux.com"><img src="https://raw.githubusercontent.com/mudiadamz/wedding-plate/main/docs/demo.gif" width="260" alt="Potongan satu ronde Piring Kondangan: lauk ditumpuk di piring, tamu lain ikut menumpuk di sebelahnya"></a>
 </p>
-
-## Game buatan Indonesia
-
-**[gaming.men](https://gaming.men)** saya bangun dan pimpin: daftar game buatan orang Indonesia yang langsung bisa dimainkan di browser. Gratis. Tiap game mencantumkan nama pembuatnya, dan game itu tetap milik mereka. Kamu yang bikin gamenya? [Kirim ke sini](https://github.com/mudiadamz/gaming-men/issues/new?template=1-tambah-game.yml).
 
 ## Coba langsung di HP
 
