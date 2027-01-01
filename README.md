@@ -10,7 +10,7 @@ Di Threads saya membuka bug yang lolos dan fitur yang saya coret.
 
 ## Game buatan Indonesia
 
-[![Empat game buatan Indonesia sedang dimainkan: Angkot Balap, Becak Keliling Kampung, Balap Karung 3D, Adu Layangan](https://raw.githubusercontent.com/mudiadamz/gaming-men/main/docs/play.gif)](https://gaming.men)
+[![Empat game buatan Indonesia sedang dimainkan: Angkot Balap, Becak Keliling Kampung, Balap Karung 3D, Adu Layangan](https://raw.githubusercontent.com/mudiadamz/mudiadamz/main/docs/play.gif)](https://gaming.men)
 
 **[gaming.men](https://gaming.men)** saya bangun dan pimpin. Gratis, tanpa download. Tiap game mencantumkan nama pembuatnya, dan game itu tetap milik mereka. Kamu yang bikin gamenya? [Kirim ke sini](https://gaming.men/kirim-game).
 
